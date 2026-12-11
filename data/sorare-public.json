@@ -108382,10 +108382,10 @@
       "attemptedFallbacks": 0,
       "fallbackErrors": []
     },
-    "refreshAttemptedAt": "2026-12-10T13:02:26.309Z",
+    "refreshAttemptedAt": "2026-12-11T08:54:43.916Z",
     "refreshError": "Risposta inventario rifiutata: nomi o dettagli essenziali non risolti (1706 record). Nessun dato degradato verrà presentato come inventario valido."
   },
   "message": "Aggiornamento non accettato; mantenuto l’ultimo inventario che aveva superato i controlli.",
   "detail": "Risposta inventario rifiutata: nomi o dettagli essenziali non risolti (1706 record). Nessun dato degradato verrà presentato come inventario valido.",
-  "refreshAttemptedAt": "2026-12-10T13:02:26.309Z"
+  "refreshAttemptedAt": "2026-12-11T08:54:43.916Z"
 }
